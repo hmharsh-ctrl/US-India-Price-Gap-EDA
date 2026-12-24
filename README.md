@@ -1,5 +1,5 @@
 # US-India Overnight Gap Project: ADR spread for 9 US-listed India-linked equities
-WEBSITE:https://us-india-price-gap-eda-25r8kjd9au2wqlawytpvc2.streamlit.app/
+Dashboard :https://us-india-price-gap-eda-25r8kjd9au2wqlawytpvc2.streamlit.app/
 
 This project studies how US-listed shares of India-linked companies drift from their Indian prices, and how that shows up
 as price gaps. It covers **9 US-listed / cross-border India-linked equities** and a dataset of **50,000+ rows**.
