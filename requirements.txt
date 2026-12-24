@@ -1,9 +1,0 @@
-pandas
-numpy
-matplotlib
-seaborn
-streamlit>=1.50
-yfinance        # only needed for src/fetch_real_data.py
-google-genai    # only needed for live Gemini briefings
-python-dotenv   # optional: load GEMINI_API_KEY from .env
-jupyter         # optional: to open the EDA notebook
